@@ -24,7 +24,7 @@ export function Contact() {
         }
         setSent(false); // Reset sent state
         setLoading(true); // Start loading
-        const service_id= "service_3x1oemx";
+        const service_id= "service_eb6btbx";
         const template_id ="template_cdznldd" ;
         const publick_key = "N3_m_AnIyQe-_9hjl";
 
